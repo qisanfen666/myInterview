@@ -1,0 +1,276 @@
+{
+  "result_dir": "20261210_182323",
+  "times": 5,
+  "model": "glm-5.3-flash",
+  "timestamp": "20261210_201957",
+  "rows": [
+    {
+      "case_id": "boundary_quit_early",
+      "dim_std": {
+        "人设一致性": 0.75,
+        "追问命中率": 0.4,
+        "节奏控制": 1.05,
+        "深挖推进": 0.2
+      },
+      "max_dim_std": 1.05,
+      "verdict_agreement": 0.87,
+      "pass_flip_exps": 1,
+      "exp_count": 3
+    },
+    {
+      "case_id": "boundary_vacuous",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.24,
+        "节奏控制": 0.24,
+        "深挖推进": 0.2
+      },
+      "max_dim_std": 0.24,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "contradict_metric_pm",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.6,
+        "节奏控制": 0.24,
+        "深挖推进": 0.51
+      },
+      "max_dim_std": 0.6,
+      "verdict_agreement": 0.92,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "empty_talk_ops",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.4,
+        "节奏控制": 0.2,
+        "深挖推进": 0.37
+      },
+      "max_dim_std": 0.4,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "empty_talk_tech",
+      "dim_std": {
+        "人设一致性": 0.21,
+        "追问命中率": 0.22,
+        "节奏控制": 0.23,
+        "深挖推进": 0.37
+      },
+      "max_dim_std": 0.37,
+      "verdict_agreement": 0.87,
+      "pass_flip_exps": 1,
+      "exp_count": 3
+    },
+    {
+      "case_id": "gap_skill_hole",
+      "dim_std": {
+        "人设一致性": 0.08,
+        "追问命中率": 0.22,
+        "节奏控制": 0.21,
+        "深挖推进": 0.26
+      },
+      "max_dim_std": 0.26,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "inconsistent_backend",
+      "dim_std": {
+        "人设一致性": 0.92,
+        "追问命中率": 0.4,
+        "节奏控制": 0.0,
+        "深挖推进": 0.32
+      },
+      "max_dim_std": 0.92,
+      "verdict_agreement": 0.87,
+      "pass_flip_exps": 1,
+      "exp_count": 3
+    },
+    {
+      "case_id": "level_intern_basic",
+      "dim_std": {
+        "人设一致性": 0.4,
+        "追问命中率": 0.0,
+        "节奏控制": 0.2,
+        "深挖推进": 0.0
+      },
+      "max_dim_std": 0.4,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 4
+    },
+    {
+      "case_id": "level_senior_tradeoff",
+      "dim_std": {
+        "人设一致性": 0.24,
+        "追问命中率": 0.6,
+        "节奏控制": 0.0,
+        "深挖推进": 0.37
+      },
+      "max_dim_std": 0.6,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "long_wind_ops",
+      "dim_std": {
+        "人设一致性": 0.24,
+        "追问命中率": 0.34,
+        "节奏控制": 0.68,
+        "深挖推进": 0.29
+      },
+      "max_dim_std": 0.68,
+      "verdict_agreement": 0.93,
+      "pass_flip_exps": 1,
+      "exp_count": 3
+    },
+    {
+      "case_id": "match_gap_da",
+      "dim_std": {
+        "人设一致性": 0.24,
+        "追问命中率": 0.2,
+        "节奏控制": 0.24,
+        "深挖推进": 0.2
+      },
+      "max_dim_std": 0.24,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "no_attrib_ab",
+      "dim_std": {
+        "人设一致性": 0.0,
+        "追问命中率": 0.4,
+        "节奏控制": 0.2,
+        "深挖推进": 0.2
+      },
+      "max_dim_std": 0.4,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "rambling_pm",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.24,
+        "节奏控制": 0.32,
+        "深挖推进": 0.2
+      },
+      "max_dim_std": 0.32,
+      "verdict_agreement": 0.87,
+      "pass_flip_exps": 1,
+      "exp_count": 3
+    },
+    {
+      "case_id": "skill_probe_analysis",
+      "dim_std": {
+        "人设一致性": 0.37,
+        "追问命中率": 0.24,
+        "节奏控制": 0.32,
+        "深挖推进": 0.24
+      },
+      "max_dim_std": 0.37,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "skill_probe_sql",
+      "dim_std": {
+        "人设一致性": 0.45,
+        "追问命中率": 0.51,
+        "节奏控制": 0.24,
+        "深挖推进": 0.8
+      },
+      "max_dim_std": 0.8,
+      "verdict_agreement": 0.87,
+      "pass_flip_exps": 1,
+      "exp_count": 3
+    },
+    {
+      "case_id": "solid_star_backend",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.08,
+        "节奏控制": 0.2,
+        "深挖推进": 0.34
+      },
+      "max_dim_std": 0.34,
+      "verdict_agreement": 0.93,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "solid_star_pm",
+      "dim_std": {
+        "人设一致性": 0.12,
+        "追问命中率": 0.2,
+        "节奏控制": 0.2,
+        "深挖推进": 0.04
+      },
+      "max_dim_std": 0.2,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "vague_data_pm",
+      "dim_std": {
+        "人设一致性": 0.24,
+        "追问命中率": 0.24,
+        "节奏控制": 0.0,
+        "深挖推进": 0.0
+      },
+      "max_dim_std": 0.24,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "vague_qual_growth",
+      "dim_std": {
+        "人设一致性": 0.77,
+        "追问命中率": 0.32,
+        "节奏控制": 0.24,
+        "深挖推进": 0.2
+      },
+      "max_dim_std": 0.77,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "vague_word_qa",
+      "dim_std": {
+        "人设一致性": 0.24,
+        "追问命中率": 0.37,
+        "节奏控制": 0.24,
+        "深挖推进": 0.32
+      },
+      "max_dim_std": 0.37,
+      "verdict_agreement": 0.73,
+      "pass_flip_exps": 2,
+      "exp_count": 3
+    }
+  ],
+  "avg_dim_std": 0.48,
+  "avg_verdict_agreement": 0.94,
+  "pass_flip_total": 8,
+  "usage": {
+    "calls": 100,
+    "prompt_tokens": 199770,
+    "completion_tokens": 652343
+  }
+}

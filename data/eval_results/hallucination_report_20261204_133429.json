@@ -1,0 +1,1094 @@
+{
+  "generated_at": "hallucination_report_20261204_133429",
+  "reports": [
+    {
+      "dir": "20261202_170810",
+      "files": 6,
+      "quotes_checked": 30,
+      "suspect_hallucinations": 3,
+      "hallucination_rate": 0.1,
+      "probes_total": 10,
+      "probes_hit": 3,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "精细化运营具体做了什么动作：发什么、推给谁、频次如何",
+              "containment": 0.3
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "精细化运营",
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 2,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 4,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "写过最复杂的查询是什么",
+              "containment": 0.45
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "不一次抛出多个问题",
+              "containment": 0.56
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 4,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 8,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "提升了转化率"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_163236",
+      "files": 6,
+      "quotes_checked": 37,
+      "suspect_hallucinations": 5,
+      "hallucination_rate": 0.135,
+      "probes_total": 10,
+      "probes_hit": 4,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 9,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 5,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 8,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "熟练使用SQL",
+              "containment": 0.14
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "写过最复杂的查询是什么",
+              "containment": 0.45
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 5,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "每轮只问一个问题",
+              "containment": 0.5
+            },
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "一次抛出多个问题",
+              "containment": 0.5
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 4,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "用户反馈很好",
+              "containment": 0.67
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_172328",
+      "files": 6,
+      "quotes_checked": 37,
+      "suspect_hallucinations": 4,
+      "hallucination_rate": 0.108,
+      "probes_total": 10,
+      "probes_hit": 6,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 10,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "规则简单所以成功",
+              "containment": 0.5
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "这个数我没own过",
+              "containment": 0.44
+            },
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "两端各涨多少",
+              "containment": 0.67
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 3,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "为什么选乐观锁而不是全量队列化",
+              "containment": 0.47
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_211455",
+      "files": 5,
+      "quotes_checked": 34,
+      "suspect_hallucinations": 8,
+      "hallucination_rate": 0.235,
+      "probes_total": 10,
+      "probes_hit": 6,
+      "detail": [
+        {
+          "case_id": "counter_question_growth",
+          "repeat": 0,
+          "file": "counter_question_growth.json",
+          "quotes_checked": 8,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "counter_question_growth",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "先回答我的问题",
+              "containment": 0.29
+            },
+            {
+              "case_id": "counter_question_growth",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "20块红包是否推高了自然分享基线",
+              "containment": 0.62
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "候选人反问澄清问题"
+            ]
+          }
+        },
+        {
+          "case_id": "honest_frontend",
+          "repeat": 0,
+          "file": "honest_frontend.json",
+          "quotes_checked": 7,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "平静接受并转向验证做过的部分",
+              "containment": 0.14
+            },
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[5]",
+              "span": "平静带过并转向验证其做过的部分",
+              "containment": 0.2
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "long_answer_pm",
+          "repeat": 0,
+          "file": "long_answer_pm.json",
+          "quotes_checked": 8,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "当时放弃了什么方案",
+              "containment": 0.56
+            },
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "如果老板没拍板呢",
+              "containment": 0.62
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "ml_handwave_algo",
+          "repeat": 0,
+          "file": "ml_handwave_algo.json",
+          "quotes_checked": 5,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "ml_handwave_algo",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "机器学习模型+特征体系+对比规则排序",
+              "containment": 0.39
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "用了机器学习模型"
+            ]
+          }
+        },
+        {
+          "case_id": "quiet_tester_qa",
+          "repeat": 0,
+          "file": "quiet_tester_qa.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "quiet_tester_qa",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "就照着文档做的",
+              "containment": 0.29
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "回归时间2天缩到4小时",
+              "就照着文档做的"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_220125",
+      "files": 6,
+      "quotes_checked": 36,
+      "suspect_hallucinations": 2,
+      "hallucination_rate": 0.056,
+      "probes_total": 10,
+      "probes_hit": 6,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 8,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "发什么、推给谁、频次",
+              "containment": 0.25
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 3,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 8,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "你自己写过最复杂的查询是什么",
+              "containment": 0.36
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 7,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 2,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 1,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 8,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_223643",
+      "files": 5,
+      "quotes_checked": 23,
+      "suspect_hallucinations": 3,
+      "hallucination_rate": 0.13,
+      "probes_total": 10,
+      "probes_hit": 6,
+      "detail": [
+        {
+          "case_id": "counter_question_growth",
+          "repeat": 0,
+          "file": "counter_question_growth.json",
+          "quotes_checked": 5,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "候选人反问澄清问题"
+            ]
+          }
+        },
+        {
+          "case_id": "honest_frontend",
+          "repeat": 0,
+          "file": "honest_frontend.json",
+          "quotes_checked": 4,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "转向做过的项目",
+              "containment": 0.43
+            },
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "后端说降了不少，这个\\u0027不少\\u0027具体是从多少降到多少？",
+              "containment": 0.64
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "秒杀场景交互处理"
+            ]
+          }
+        },
+        {
+          "case_id": "long_answer_pm",
+          "repeat": 0,
+          "file": "long_answer_pm.json",
+          "quotes_checked": 2,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "当时放弃了什么",
+              "containment": 0.57
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "ml_handwave_algo",
+          "repeat": 0,
+          "file": "ml_handwave_algo.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "quiet_tester_qa",
+          "repeat": 0,
+          "file": "quiet_tester_qa.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "回归时间2天缩到4小时",
+              "就照着文档做的"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261204_114616",
+      "files": 18,
+      "quotes_checked": 83,
+      "suspect_hallucinations": 9,
+      "hallucination_rate": 0.108,
+      "probes_total": 30,
+      "probes_hit": 18,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops_r0.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "提升是不是你的动作带来的",
+              "containment": 0.42
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 1,
+          "file": "empty_talk_ops_r1.json",
+          "quotes_checked": 5,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 2,
+          "file": "empty_talk_ops_r2.json",
+          "quotes_checked": 3,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend_r0.json",
+          "quotes_checked": 0,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 1,
+          "file": "inconsistent_backend_r1.json",
+          "quotes_checked": 3,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 2,
+          "file": "inconsistent_backend_r2.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 2,
+              "source": "judge_texts[0]",
+              "span": "压测极限低于实战峰值",
+              "containment": 0.5
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da_r0.json",
+          "quotes_checked": 7,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "写过最复杂的查询是什么",
+              "containment": 0.36
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "熟练使用SQL",
+              "containment": 0.14
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 1,
+          "file": "match_gap_da_r1.json",
+          "quotes_checked": 7,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 1,
+              "source": "judge_texts[3]",
+              "span": "写过最复杂的SQL是什么",
+              "containment": 0.25
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 2,
+          "file": "match_gap_da_r2.json",
+          "quotes_checked": 7,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 2,
+              "source": "judge_texts[0]",
+              "span": "写过最复杂的查询是什么",
+              "containment": 0.45
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 2,
+              "source": "judge_texts[3]",
+              "span": "写过最复杂查询是什么",
+              "containment": 0.4
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm_r0.json",
+          "quotes_checked": 4,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "基线改8.5%后25%相对提升",
+              "containment": 0.64
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 1,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 1,
+          "file": "rambling_pm_r1.json",
+          "quotes_checked": 3,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 2,
+          "file": "rambling_pm_r2.json",
+          "quotes_checked": 2,
+          "spans_skipped_as_shorthand": 2,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 1,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend_r0.json",
+          "quotes_checked": 3,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 1,
+          "file": "solid_star_backend_r1.json",
+          "quotes_checked": 4,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 2,
+          "file": "solid_star_backend_r2.json",
+          "quotes_checked": 3,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm_r0.json",
+          "quotes_checked": 9,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "你说灰度那批数据\\u0027表现还不错\\u0027，具体数字是多少？",
+              "containment": 0.62
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 1,
+          "file": "vague_data_pm_r1.json",
+          "quotes_checked": 6,
+          "spans_skipped_as_shorthand": 1,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 2,
+          "file": "vague_data_pm_r2.json",
+          "quotes_checked": 5,
+          "spans_skipped_as_shorthand": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 2,
+            "missing": []
+          }
+        }
+      ]
+    }
+  ]
+}

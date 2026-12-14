@@ -1,0 +1,15 @@
+# 密钥与环境
+.env
+
+# 个人文档（不入公开仓库）
+项目经历-AI产品.md
+
+# 本地产物与截图
+.screenshots/
+
+# 运行产物（评测存档 data/eval_results/ 保留入库，作为迭代证据）
+data/sessions/
+data/reports/
+__pycache__/
+*.pyc
+.trae/

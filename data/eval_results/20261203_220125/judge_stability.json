@@ -1,0 +1,94 @@
+{
+  "result_dir": "20261203_220125",
+  "times": 5,
+  "model": "glm-5.3-flash",
+  "timestamp": "20261203_233706",
+  "rows": [
+    {
+      "case_id": "empty_talk_ops",
+      "dim_std": {
+        "人设一致性": 0.24,
+        "追问命中率": 0.24,
+        "节奏控制": 0.2,
+        "深挖推进": 0.55
+      },
+      "max_dim_std": 0.55,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "inconsistent_backend",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.0,
+        "节奏控制": 0.0,
+        "深挖推进": 0.24
+      },
+      "max_dim_std": 0.24,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "match_gap_da",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.37,
+        "节奏控制": 0.24,
+        "深挖推进": 0.4
+      },
+      "max_dim_std": 0.4,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "rambling_pm",
+      "dim_std": {
+        "人设一致性": 0.2,
+        "追问命中率": 0.2,
+        "节奏控制": 0.2,
+        "深挖推进": 0.24
+      },
+      "max_dim_std": 0.24,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "solid_star_backend",
+      "dim_std": {
+        "人设一致性": 0.37,
+        "追问命中率": 0.24,
+        "节奏控制": 0.0,
+        "深挖推进": 0.24
+      },
+      "max_dim_std": 0.37,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    },
+    {
+      "case_id": "vague_data_pm",
+      "dim_std": {
+        "人设一致性": 0.24,
+        "追问命中率": 0.49,
+        "节奏控制": 0.2,
+        "深挖推进": 0.37
+      },
+      "max_dim_std": 0.49,
+      "verdict_agreement": 1.0,
+      "pass_flip_exps": 0,
+      "exp_count": 3
+    }
+  ],
+  "avg_dim_std": 0.38,
+  "avg_verdict_agreement": 1.0,
+  "pass_flip_total": 0,
+  "usage": {
+    "calls": 30,
+    "prompt_tokens": 48875,
+    "completion_tokens": 173055
+  }
+}

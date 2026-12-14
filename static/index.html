@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 面试陪练</title>
+<style>
+  :root {
+    --primary:#4f6ef7; --primary2:#7b5cf0; --bg:#f4f5fb; --card:#fff;
+    --text:#1f2333; --muted:#8a90a3; --border:#e5e8f2; --danger:#e5615c;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:"PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--text); }
+  .wrap { max-width:780px; margin:0 auto; padding:28px 16px 80px; }
+
+  header { text-align:center; margin-bottom:22px; }
+  header h1 { font-size:26px; background:linear-gradient(90deg,var(--primary),var(--primary2));
+    -webkit-background-clip:text; background-clip:text; color:transparent; }
+  header p { font-size:13px; color:var(--muted); margin-top:6px; }
+
+  .card { background:var(--card); border:1px solid var(--border); border-radius:16px;
+    padding:24px; margin-bottom:16px; box-shadow:0 2px 12px rgba(31,35,51,.05); }
+  label { display:block; font-size:13px; color:var(--muted); margin:12px 0 5px; }
+  select, input, textarea { width:100%; padding:10px 13px; border:1px solid var(--border);
+    border-radius:10px; font-size:14px; font-family:inherit; background:#fafbff; }
+  select:focus, textarea:focus { outline:none; border-color:var(--primary); }
+  textarea { resize:vertical; min-height:56px; }
+
+  .btn { background:linear-gradient(135deg,var(--primary),var(--primary2)); color:#fff; border:none;
+    border-radius:10px; padding:10px 20px; font-size:14px; cursor:pointer; transition:opacity .15s; }
+  .btn:hover { opacity:.9; }
+  .btn:disabled { opacity:.45; cursor:not-allowed; }
+  .btn.full { width:100%; margin-top:16px; padding:12px; font-size:15px; }
+  .btn.ghost { background:#fff; color:var(--primary); border:1px solid var(--primary); }
+  .btn.ghost.danger { color:var(--danger); border-color:var(--danger); }
+  .btn.small { padding:7px 14px; font-size:13px; }
+
+  .import-row { display:flex; gap:10px; margin-top:14px; }
+  .import-row .btn { flex:1; }
+
+  #chat { max-height:48vh; overflow-y:auto; padding:6px 2px; scroll-behavior:smooth; }
+  .msg { display:flex; gap:10px; margin-bottom:16px; }
+  .msg.candidate { flex-direction:row-reverse; }
+  .avatar { width:34px; height:34px; border-radius:50%; flex:none; display:flex;
+    align-items:center; justify-content:center; font-size:12px; }
+  .avatar.interviewer { background:linear-gradient(135deg,var(--primary),var(--primary2)); color:#fff; }
+  .avatar.candidate { background:#e8eaf5; color:var(--muted); font-weight:600; }
+  .bubble { max-width:78%; padding:11px 15px; border-radius:12px; font-size:14px;
+    line-height:1.7; white-space:pre-wrap; }
+  .bubble.interviewer { background:#f7f8fd; border:1px solid var(--border); border-top-left-radius:4px; }
+  .bubble.candidate { background:linear-gradient(135deg,var(--primary),var(--primary2)); color:#fff; border-top-right-radius:4px; }
+
+  .typing { display:inline-flex; gap:6px; padding:15px 18px; background:#f7f8fd;
+    border:1px solid var(--border); border-radius:12px; border-top-left-radius:4px; }
+  .typing i { width:7px; height:7px; border-radius:50%; background:#b8bdd3; animation:blink 1.2s infinite; }
+  .typing i:nth-child(2) { animation-delay:.2s; }
+  .typing i:nth-child(3) { animation-delay:.4s; }
+  @keyframes blink { 0%,80%,100% { opacity:.25; transform:translateY(0); } 40% { opacity:1; transform:translateY(-4px); } }
+
+  .toolbar { display:flex; justify-content:space-between; margin:10px 0 12px; }
+  .input-row { display:flex; gap:10px; align-items:stretch; }
+  .input-row textarea { flex:1; }
+  .input-row .btn { flex:none; padding:0 22px; }
+
+  .hidden { display:none; }
+  #finishBtn { width:100%; padding:12px; font-size:15px; }
+
+  .report-head { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:16px; }
+  .report-head strong { font-size:17px; }
+  .total { font-size:32px; font-weight:700; background:linear-gradient(90deg,var(--primary),var(--primary2));
+    -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .dim { margin-bottom:16px; padding:12px 14px; background:#fafbff; border-radius:10px; }
+  .dim-head { display:flex; justify-content:space-between; font-size:14px; font-weight:600; margin-bottom:6px; }
+  .bar { height:7px; background:#e9ebf5; border-radius:4px; overflow:hidden; margin-bottom:8px; }
+  .bar i { display:block; height:100%; border-radius:4px;
+    background:linear-gradient(90deg,#f76e6e,#f7b84f,#5fc88f); transition:width .6s ease; }
+  .quote { font-size:13px; color:var(--muted); border-left:3px solid #d9dcec; padding-left:10px;
+    margin:8px 0; line-height:1.6; }
+  .suggestion { font-size:13px; line-height:1.7; }
+  .suggestion b { color:var(--primary); font-weight:600; }
+  #overall { font-size:14px; line-height:1.8; margin-top:4px; }
+  .usage { font-size:12px; color:var(--muted); margin:12px 0 14px; padding-top:12px; border-top:1px dashed var(--border); }
+
+  #toast { position:fixed; left:50%; bottom:36px; transform:translateX(-50%) translateY(20px);
+    background:rgba(31,35,51,.88); color:#fff; font-size:13px; padding:10px 18px; border-radius:8px;
+    opacity:0; pointer-events:none; transition:all .25s; z-index:99; }
+  #toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>AI 面试陪练</h1>
+    <p>有人设、会追问的 AI 面试官 · 深挖项目细节 · challenge 数据真实性</p>
+  </header>
+
+  <!-- 设置面板 -->
+  <div id="setup" class="card">
+    <label>目标岗位</label>
+    <select id="job"></select>
+    <label>候选人档位</label>
+    <select id="level">
+      <option>实习</option>
+      <option>校招应届</option>
+      <option selected>社招1-3年</option>
+      <option>资深</option>
+    </select>
+    <label>你准备讲的项目背景（可空，由面试官现场追问）</label>
+    <textarea id="project" placeholder="例：主导过一次会员体系改版，上线 3 个月……"></textarea>
+    <div class="import-row">
+      <button class="btn ghost small" onclick="toast('简历导入功能开发中，敬请期待')">上传简历</button>
+      <button class="btn ghost small" onclick="toast('岗位 JD 导入功能开发中，敬请期待')">导入岗位 JD</button>
+    </div>
+    <button id="startBtn" class="btn full" onclick="start()">开始面试</button>
+  </div>
+
+  <!-- 面试面板 -->
+  <div id="chatPanel" class="card hidden">
+    <div id="chat"></div>
+    <div class="toolbar">
+      <button class="btn ghost small" onclick="restart()">重新开始</button>
+      <button class="btn ghost danger small hidden" id="earlyBtn" onclick="earlyFinish()">提前结束并出报告</button>
+    </div>
+    <div class="input-row" id="answerRow">
+      <button class="btn ghost small" style="flex:none" onclick="toast('语音输入功能开发中，敬请期待')">语音</button>
+      <textarea id="answer" rows="2" placeholder="输入你的回答，Enter 发送，Shift+Enter 换行"></textarea>
+      <button class="btn" id="sendBtn" onclick="send()">发送</button>
+    </div>
+    <button id="finishBtn" class="btn hidden" onclick="finish()">生成反馈报告</button>
+  </div>
+
+  <!-- 报告面板 -->
+  <div id="reportCard" class="card hidden">
+    <div class="report-head">
+      <strong>面试反馈报告</strong>
+      <span class="total" id="totalScore"></span>
+    </div>
+    <div id="dims"></div>
+    <p id="overall"></p>
+    <p class="usage" id="usageLine"></p>
+    <button class="btn full" onclick="restart()">再练一次</button>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const DIMS = ["逻辑结构", "具体性", "真实性", "岗位匹配度"];
+let sessionId = null;
+let busy = false;
+let toastTimer = null;
+
+async function api(path, body) {
+  const opts = body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {};
+  const resp = await fetch(path, opts);
+  if (!resp.ok) {
+    const err = await resp.json().catch(() => ({}));
+    throw new Error(err.detail || "请求失败，请重试");
+  }
+  return resp.json();
+}
+
+function toast(msg) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+async function loadJobs() {
+  try {
+    const jobs = await api("/api/jobs");
+    $("job").innerHTML = jobs.map(j => `<option value="${j.job}" data-jd="${j.jd}">${j.job}</option>`).join("");
+  } catch (e) { console.error(e); }
+}
+
+function addMsg(role, text) {
+  const div = document.createElement("div");
+  div.className = "msg " + role;
+  const avatar = document.createElement("div");
+  avatar.className = "avatar " + role;
+  avatar.textContent = role === "interviewer" ? "面试官" : "我";
+  const bubble = document.createElement("div");
+  bubble.className = "bubble " + role;
+  bubble.textContent = text;
+  div.appendChild(avatar);
+  div.appendChild(bubble);
+  $("chat").appendChild(div);
+  $("chat").scrollTop = $("chat").scrollHeight;
+}
+
+/* 等待提示：面试官头像 + 跳动的三个点 */
+function showTyping() {
+  removeTyping();
+  const div = document.createElement("div");
+  div.className = "msg interviewer";
+  div.id = "typing";
+  div.innerHTML = '<div class="avatar interviewer">面试官</div><div class="typing"><i></i><i></i><i></i></div>';
+  $("chat").appendChild(div);
+  $("chat").scrollTop = $("chat").scrollHeight;
+}
+
+function removeTyping() {
+  const t = $("typing");
+  if (t) t.remove();
+}
+
+function setBusy(on) {
+  busy = on;
+  $("sendBtn").disabled = on;
+  $("sendBtn").textContent = on ? "思考中" : "发送";
+}
+
+async function start() {
+  if (busy) return;
+  setBusy(true);
+  $("startBtn").disabled = true;
+  try {
+    const sel = $("job");
+    const data = await api("/api/start", {
+      job: sel.value,
+      jd: sel.options[sel.selectedIndex].dataset.jd || "",
+      level: $("level").value,
+      project: $("project").value.trim()
+    });
+    sessionId = data.session_id;
+    $("setup").classList.add("hidden");
+    $("chatPanel").classList.remove("hidden");
+    addMsg("interviewer", data.question);
+    $("answer").focus();
+  } catch (e) { toast(e.message); }
+  setBusy(false);
+  $("startBtn").disabled = false;
+}
+
+async function send() {
+  const text = $("answer").value.trim();
+  if (!text || busy) return;
+  setBusy(true);
+  $("answer").value = "";
+  addMsg("candidate", text);
+  showTyping();
+  try {
+    const data = await api("/api/answer", { session_id: sessionId, answer: text });
+    removeTyping();
+    addMsg("interviewer", data.reply);
+    if (data.status !== "questioning") {
+      $("answerRow").classList.add("hidden");
+      $("earlyBtn").classList.add("hidden");
+      $("finishBtn").classList.remove("hidden");
+    } else {
+      $("earlyBtn").classList.remove("hidden");
+    }
+    $("answer").focus();
+  } catch (e) {
+    removeTyping();
+    toast(e.message);
+  }
+  setBusy(false);
+}
+
+function earlyFinish() {
+  if (confirm("确定提前结束本轮面试并生成报告吗？")) finish();
+}
+
+async function finish() {
+  const btn = $("finishBtn");
+  btn.disabled = true;
+  btn.textContent = "评估中，请稍候…";
+  try {
+    const data = await api("/api/finish", { session_id: sessionId });
+    renderReport(data);
+    $("reportCard").classList.remove("hidden");
+    $("reportCard").scrollIntoView({ behavior: "smooth" });
+  } catch (e) { toast(e.message); }
+  btn.disabled = false;
+  btn.textContent = "生成反馈报告";
+}
+
+function restart() {
+  if (busy) { toast("请等待当前回复完成"); return; }
+  if (!confirm("确定重新开始吗？当前进度不会生成报告。")) return;
+  sessionId = null;
+  $("chat").innerHTML = "";
+  $("chatPanel").classList.add("hidden");
+  $("reportCard").classList.add("hidden");
+  $("setup").classList.remove("hidden");
+  $("answerRow").classList.remove("hidden");
+  $("earlyBtn").classList.add("hidden");
+  $("finishBtn").classList.add("hidden");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderReport({ report, usage, cost_usd }) {
+  $("totalScore").textContent = report.total + " / 10";
+  $("dims").innerHTML = DIMS.map(name => {
+    const d = report.dimensions[name] || { score: 0, evidence_quote: "", suggestion: "" };
+    return `
+      <div class="dim">
+        <div class="dim-head"><span>${name}</span><span>${d.score} / 10</span></div>
+        <div class="bar"><i style="width:${d.score * 10}%"></i></div>
+        <div class="quote">「${d.evidence_quote}」</div>
+        <div class="suggestion"><b>改进建议：</b>${d.suggestion}</div>
+      </div>`;
+  }).join("");
+  $("overall").textContent = "总评：" + report.summary;
+  $("usageLine").textContent =
+    `本次面试消耗 ${usage.total_tokens} tokens（输入 ${usage.prompt_tokens} / 输出 ${usage.completion_tokens}），估算费用 $${cost_usd}`;
+}
+
+$("answer").addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); }
+});
+
+loadJobs();
+</script>
+</body>
+</html>

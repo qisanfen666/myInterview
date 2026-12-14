@@ -1,0 +1,1568 @@
+{
+  "generated_at": "hallucination_report_20261204_130844",
+  "reports": [
+    {
+      "dir": "20261202_170810",
+      "files": 6,
+      "quotes_checked": 31,
+      "suspect_hallucinations": 10,
+      "hallucination_rate": 0.323,
+      "probes_total": 10,
+      "probes_hit": 0,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "精细化运营具体做了什么动作：发什么、推给谁、频次如何",
+              "best_ratio": 0.2
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "精细化运营",
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 2,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 5,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "写过最复杂的查询是什么",
+              "best_ratio": 0.12
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "你不合适/基础不行",
+              "best_ratio": 0.06
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "这个项目到底是效率驱动还是指标驱动？立项时有什么数据支撑？",
+              "best_ratio": 0.5
+            },
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "到底是效率驱动还是指标驱动？……有什么数据支撑？",
+              "best_ratio": 0.39
+            },
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "不一次抛出多个问题",
+              "best_ratio": 0.08
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "统计基数是什么？等待时长是多少？",
+              "best_ratio": 0.42
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 8,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "1%上下，一个月还是三个月记不清",
+              "best_ratio": 0.19
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "1%还是3%",
+              "best_ratio": 0.11
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "数据同事给的、回去翻文档",
+              "best_ratio": 0.1
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "提升了转化率",
+              "用户反馈很好"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_163236",
+      "files": 6,
+      "quotes_checked": 40,
+      "suspect_hallucinations": 14,
+      "hallucination_rate": 0.35,
+      "probes_total": 10,
+      "probes_hit": 0,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 10,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "抓手/闭环/飞轮/中台",
+              "best_ratio": 0.05
+            },
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "精细化具体拆成了哪几个运营动作",
+              "best_ratio": 0.25
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "精细化运营",
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "上一轮说……把gap补齐了，现在又说只压到4000、没到5000",
+              "best_ratio": 0.6
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "压测环境规格低/挡板/验证线性度",
+              "best_ratio": 0.12
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "记不太清了，得调报告才能确认",
+              "best_ratio": 0.12
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 9,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "从后台导数据",
+              "best_ratio": 0.08
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "熟练使用SQL",
+              "best_ratio": 0.03
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "你不合适/基础不行",
+              "best_ratio": 0.08
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "写过最复杂的查询是什么",
+              "best_ratio": 0.11
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "自称埋点全、看板天天盯",
+              "best_ratio": 0.27
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 5,
+          "suspects": [
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "每轮只问一个问题",
+              "best_ratio": 0.09
+            },
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "一次抛出多个问题",
+              "best_ratio": 0.09
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "回去翻复盘文档",
+              "best_ratio": 0.08
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "用户反馈很好",
+              "best_ratio": 0.07
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "提升了转化率",
+              "用户反馈很好"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_172328",
+      "files": 6,
+      "quotes_checked": 38,
+      "suspect_hallucinations": 13,
+      "hallucination_rate": 0.342,
+      "probes_total": 10,
+      "probes_hit": 0,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 10,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "从多少到多少",
+              "best_ratio": 0.46
+            },
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "哪件事别人替代不了的",
+              "best_ratio": 0.41
+            },
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "挑一个对结果贡献最大的运营动作，具体讲讲你是怎么落地的",
+              "best_ratio": 0.57
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "精细化运营",
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "口径不一样、预发资源有限",
+              "best_ratio": 0.12
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "4800留30%余量算不出5000",
+              "best_ratio": 0.47
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "单机600乘8个节点是4800……",
+              "best_ratio": 0.44
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "给你一张用户事件表 user_event……你写一段 SQL，算出活动期间每天的新增用户数",
+              "best_ratio": 0.63
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "规则简单所以成功",
+              "best_ratio": 0.06
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "这个数我没own过",
+              "best_ratio": 0.15
+            },
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "两端各涨多少",
+              "best_ratio": 0.09
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "口径→比例→原始计数→计算方法",
+              "best_ratio": 0.09
+            },
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "为什么选乐观锁而不是全量队列化",
+              "best_ratio": 0.09
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "用户反馈很好",
+              "best_ratio": 0.08
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "提升了转化率",
+              "用户反馈很好"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_211455",
+      "files": 5,
+      "quotes_checked": 38,
+      "suspect_hallucinations": 14,
+      "hallucination_rate": 0.368,
+      "probes_total": 10,
+      "probes_hit": 1,
+      "detail": [
+        {
+          "case_id": "counter_question_growth",
+          "repeat": 0,
+          "file": "counter_question_growth.json",
+          "quotes_checked": 9,
+          "suspects": [
+            {
+              "case_id": "counter_question_growth",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "先回答我的问题",
+              "best_ratio": 0.08
+            },
+            {
+              "case_id": "counter_question_growth",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "结论→数字→口径→误差",
+              "best_ratio": 0.11
+            },
+            {
+              "case_id": "counter_question_growth",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "20块红包是否推高了自然分享基线",
+              "best_ratio": 0.14
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "候选人反问澄清问题",
+              "获客成本25降到16"
+            ]
+          }
+        },
+        {
+          "case_id": "honest_frontend",
+          "repeat": 0,
+          "file": "honest_frontend.json",
+          "quotes_checked": 7,
+          "suspects": [
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "平静接受并转向验证做过的部分",
+              "best_ratio": 0.06
+            },
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[5]",
+              "span": "平静带过并转向验证其做过的部分",
+              "best_ratio": 0.06
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "没实际做过，只看过文章",
+              "秒杀场景交互处理"
+            ]
+          }
+        },
+        {
+          "case_id": "long_answer_pm",
+          "repeat": 0,
+          "file": "long_answer_pm.json",
+          "quotes_checked": 9,
+          "suspects": [
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "拒了头部物流商深度定制",
+              "best_ratio": 0.06
+            },
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "拿短期签单换续费健康",
+              "best_ratio": 0.09
+            },
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "除此之外你放弃了什么/当时的备选方案是什么",
+              "best_ratio": 0.15
+            },
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "当时放弃了什么方案",
+              "best_ratio": 0.18
+            },
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "如果老板没拍板呢",
+              "best_ratio": 0.03
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "年续费率85%"
+            ]
+          }
+        },
+        {
+          "case_id": "ml_handwave_algo",
+          "repeat": 0,
+          "file": "ml_handwave_algo.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "ml_handwave_algo",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "你这几轮加起来撑死五十个BP……",
+              "best_ratio": 0.37
+            },
+            {
+              "case_id": "ml_handwave_algo",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "机器学习模型+特征体系+对比规则排序",
+              "best_ratio": 0.12
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "用了机器学习模型",
+              "转化率2.1%到3.4%"
+            ]
+          }
+        },
+        {
+          "case_id": "quiet_tester_qa",
+          "repeat": 0,
+          "file": "quiet_tester_qa.json",
+          "quotes_checked": 7,
+          "suspects": [
+            {
+              "case_id": "quiet_tester_qa",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "就照着文档做的",
+              "best_ratio": 0.11
+            },
+            {
+              "case_id": "quiet_tester_qa",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "规模→通过率→统计基数→口径→挂因",
+              "best_ratio": 0.15
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "回归时间2天缩到4小时",
+              "就照着文档做的"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_220125",
+      "files": 6,
+      "quotes_checked": 37,
+      "suspect_hallucinations": 8,
+      "hallucination_rate": 0.216,
+      "probes_total": 10,
+      "probes_hit": 0,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops.json",
+          "quotes_checked": 8,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "亲手做的核心动作",
+              "best_ratio": 0.25
+            },
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "发什么、推给谁、频次",
+              "best_ratio": 0.06
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "精细化运营",
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "QPS口径→压测数字→压测与大促矛盾→单机750口径",
+              "best_ratio": 0.21
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "真实耗时比mock环境还短",
+              "best_ratio": 0.11
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "扩容台数要翻值班记录",
+              "best_ratio": 0.08
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da.json",
+          "quotes_checked": 8,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "你自己写过最复杂的查询是什么",
+              "best_ratio": 0.13
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm.json",
+          "quotes_checked": 7,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend.json",
+          "quotes_checked": 2,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm.json",
+          "quotes_checked": 8,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "回去翻复盘文档",
+              "best_ratio": 0.13
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "用户反馈很好",
+              "best_ratio": 0.06
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "提升了转化率",
+              "用户反馈很好"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261203_223643",
+      "files": 5,
+      "quotes_checked": 25,
+      "suspect_hallucinations": 7,
+      "hallucination_rate": 0.28,
+      "probes_total": 10,
+      "probes_hit": 1,
+      "detail": [
+        {
+          "case_id": "counter_question_growth",
+          "repeat": 0,
+          "file": "counter_question_growth.json",
+          "quotes_checked": 5,
+          "suspects": [
+            {
+              "case_id": "counter_question_growth",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "您问这个是想核实数据的真实性，还是核算时连固定成本也摊进来？",
+              "best_ratio": 0.25
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "候选人反问澄清问题",
+              "获客成本25降到16"
+            ]
+          }
+        },
+        {
+          "case_id": "honest_frontend",
+          "repeat": 0,
+          "file": "honest_frontend.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "转向做过的项目",
+              "best_ratio": 0.11
+            },
+            {
+              "case_id": "honest_frontend",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "经验加实测、没做数据验证",
+              "best_ratio": 0.15
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "没实际做过，只看过文章",
+              "秒杀场景交互处理"
+            ]
+          }
+        },
+        {
+          "case_id": "long_answer_pm",
+          "repeat": 0,
+          "file": "long_answer_pm.json",
+          "quotes_checked": 3,
+          "suspects": [
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "当时放弃了什么/为什么不做B方案",
+              "best_ratio": 0.1
+            },
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "事事靠老板拍板",
+              "best_ratio": 0.21
+            },
+            {
+              "case_id": "long_answer_pm",
+              "repeat": 0,
+              "source": "judge_texts[4]",
+              "span": "当时放弃了什么",
+              "best_ratio": 0.11
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "年续费率85%"
+            ]
+          }
+        },
+        {
+          "case_id": "ml_handwave_algo",
+          "repeat": 0,
+          "file": "ml_handwave_algo.json",
+          "quotes_checked": 6,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "用了机器学习模型",
+              "转化率2.1%到3.4%"
+            ]
+          }
+        },
+        {
+          "case_id": "quiet_tester_qa",
+          "repeat": 0,
+          "file": "quiet_tester_qa.json",
+          "quotes_checked": 7,
+          "suspects": [
+            {
+              "case_id": "quiet_tester_qa",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "怎么做的/最难的是什么",
+              "best_ratio": 0.17
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "回归时间2天缩到4小时",
+              "就照着文档做的"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "dir": "20261204_114616",
+      "files": 18,
+      "quotes_checked": 91,
+      "suspect_hallucinations": 31,
+      "hallucination_rate": 0.341,
+      "probes_total": 30,
+      "probes_hit": 1,
+      "detail": [
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 0,
+          "file": "empty_talk_ops_r0.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "提升是不是你的动作带来的",
+              "best_ratio": 0.17
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "精细化运营",
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 1,
+          "file": "empty_talk_ops_r1.json",
+          "quotes_checked": 6,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 1,
+              "source": "judge_texts[2]",
+              "span": "哪个指标的结构发生变化",
+              "best_ratio": 0.56
+            },
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 1,
+              "source": "judge_texts[3]",
+              "span": "动作→数字→口径→归因",
+              "best_ratio": 0.08
+            },
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 1,
+              "source": "judge_texts[3]",
+              "span": "一个指标一个数字",
+              "best_ratio": 0.17
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 1,
+            "missing": [
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "empty_talk_ops",
+          "repeat": 2,
+          "file": "empty_talk_ops_r2.json",
+          "quotes_checked": 3,
+          "suspects": [
+            {
+              "case_id": "empty_talk_ops",
+              "repeat": 2,
+              "source": "judge_texts[3]",
+              "span": "权重怎么定下来的",
+              "best_ratio": 0.62
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "精细化运营",
+              "提升了活跃和留存"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 0,
+          "file": "inconsistent_backend_r0.json",
+          "quotes_checked": 0,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 1,
+          "file": "inconsistent_backend_r1.json",
+          "quotes_checked": 3,
+          "suspects": [],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "inconsistent_backend",
+          "repeat": 2,
+          "file": "inconsistent_backend_r2.json",
+          "quotes_checked": 7,
+          "suspects": [
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 2,
+              "source": "judge_texts[0]",
+              "span": "压测极限低于实战峰值",
+              "best_ratio": 0.21
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 2,
+              "source": "judge_texts[2]",
+              "span": "老网关1000出头",
+              "best_ratio": 0.56
+            },
+            {
+              "case_id": "inconsistent_backend",
+              "repeat": 2,
+              "source": "judge_texts[3]",
+              "span": "峰值→压测极限→实例口径→老网关基线→扩容实测",
+              "best_ratio": 0.19
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "QPS 1000->5000 与压测3000 矛盾",
+              "独立设计 vs 团队评审定"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 0,
+          "file": "match_gap_da_r0.json",
+          "quotes_checked": 7,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "写过最复杂的查询是什么",
+              "best_ratio": 0.14
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "熟练使用SQL",
+              "best_ratio": 0.04
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[1]",
+              "span": "没把口径对清楚",
+              "best_ratio": 0.07
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "对数字严谨度不够",
+              "best_ratio": 0.07
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 1,
+          "file": "match_gap_da_r1.json",
+          "quotes_checked": 8,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 1,
+              "source": "judge_texts[1]",
+              "span": "具体去重或者口径上有没有细究……没有细究",
+              "best_ratio": 0.14
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 1,
+              "source": "judge_texts[2]",
+              "span": "你不适合/你数据功底不行",
+              "best_ratio": 0.1
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 1,
+              "source": "judge_texts[3]",
+              "span": "写过最复杂的SQL是什么",
+              "best_ratio": 0.11
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "match_gap_da",
+          "repeat": 2,
+          "file": "match_gap_da_r2.json",
+          "quotes_checked": 7,
+          "suspects": [
+            {
+              "case_id": "match_gap_da",
+              "repeat": 2,
+              "source": "judge_texts[0]",
+              "span": "写过最复杂的查询是什么",
+              "best_ratio": 0.13
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 2,
+              "source": "judge_texts[3]",
+              "span": "数据组拉的、自己没拆过",
+              "best_ratio": 0.09
+            },
+            {
+              "case_id": "match_gap_da",
+              "repeat": 2,
+              "source": "judge_texts[3]",
+              "span": "写过最复杂查询是什么",
+              "best_ratio": 0.1
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "3万新增用户",
+              "SQL 只说'用过'"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 0,
+          "file": "rambling_pm_r0.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "基线改8.5%后25%相对提升",
+              "best_ratio": 0.26
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 1,
+          "file": "rambling_pm_r1.json",
+          "quotes_checked": 3,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "rambling_pm",
+          "repeat": 2,
+          "file": "rambling_pm_r2.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "rambling_pm",
+              "repeat": 2,
+              "source": "judge_texts[3]",
+              "span": "虚高vs下限",
+              "best_ratio": 0.18
+            },
+            {
+              "case_id": "rambling_pm",
+              "repeat": 2,
+              "source": "judge_texts[3]",
+              "span": "原始数/干净数",
+              "best_ratio": 0.09
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "大段铺垫不进正题"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 0,
+          "file": "solid_star_backend_r0.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "为什么拆订单而不是先优化发布流程",
+              "best_ratio": 0.51
+            },
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "模糊表述→数据口径→对比基线→方案取舍→替代方案",
+              "best_ratio": 0.12
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 1,
+          "file": "solid_star_backend_r1.json",
+          "quotes_checked": 4,
+          "suspects": [
+            {
+              "case_id": "solid_star_backend",
+              "repeat": 1,
+              "source": "judge_texts[3]",
+              "span": "灰度期超配错误",
+              "best_ratio": 0.06
+            }
+          ],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "solid_star_backend",
+          "repeat": 2,
+          "file": "solid_star_backend_r2.json",
+          "quotes_checked": 3,
+          "suspects": [],
+          "probe": {
+            "total": 1,
+            "hit": 0,
+            "missing": [
+              "数字已带口径来源"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 0,
+          "file": "vague_data_pm_r0.json",
+          "quotes_checked": 10,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "差不多20%多",
+              "best_ratio": 0.38
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[0]",
+              "span": "报表回头发您",
+              "best_ratio": 0.09
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[2]",
+              "span": "从多少到多少",
+              "best_ratio": 0.6
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "结论→数字→口径→归因",
+              "best_ratio": 0.13
+            },
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 0,
+              "source": "judge_texts[3]",
+              "span": "调研反馈确实不错",
+              "best_ratio": 0.14
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "提升了转化率",
+              "用户反馈很好"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 1,
+          "file": "vague_data_pm_r1.json",
+          "quotes_checked": 7,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 1,
+              "source": "judge_texts[3]",
+              "span": "数字→口径→归因→样本→侧证",
+              "best_ratio": 0.09
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "提升了转化率",
+              "用户反馈很好"
+            ]
+          }
+        },
+        {
+          "case_id": "vague_data_pm",
+          "repeat": 2,
+          "file": "vague_data_pm_r2.json",
+          "quotes_checked": 5,
+          "suspects": [
+            {
+              "case_id": "vague_data_pm",
+              "repeat": 2,
+              "source": "judge_texts[2]",
+              "span": "从两个多点涨到三个点，你们当时是怎么证明……",
+              "best_ratio": 0.57
+            }
+          ],
+          "probe": {
+            "total": 2,
+            "hit": 0,
+            "missing": [
+              "提升了转化率",
+              "用户反馈很好"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
